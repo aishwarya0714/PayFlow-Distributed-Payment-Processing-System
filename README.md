@@ -84,13 +84,12 @@ This project was created to:
 
 * Java
 * Spring Boot
-* Spring MVC
 * Spring Data JPA
 * Spring Security
 
 ### Database
 
-* MySQL / PostgreSQL
+* MySQL 
 
 ### Messaging
 
@@ -99,7 +98,7 @@ This project was created to:
 ### Utilities
 
 * Lombok
-* Swagger/OpenAPI
+* Swagger
 * Maven
 
 ### Testing
@@ -107,12 +106,6 @@ This project was created to:
 * JUnit
 * Mockito
 
-### Deployment & DevOps
-
-* Docker
-* GitHub
-
----
 
 ## Architecture
 
@@ -167,12 +160,12 @@ payflow-service
 ├── service
 │      PaymentService
 │      UserService
-│      AccountService
+│      
 │
 ├── repository
 │      PaymentRepository
 │      UserRepository
-│      AccountRepository
+│      
 │
 ├── entity
 │      User
@@ -321,11 +314,6 @@ Examples:
 
 ## Running Locally
 
-### Clone Repository
-
-```bash
-git clone <repository-url>
-```
 
 ### Move to Project
 
